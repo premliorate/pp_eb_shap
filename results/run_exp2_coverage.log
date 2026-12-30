@@ -1,0 +1,20 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/31 00:26:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 00:26:22 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+Completed 40 trials
+Completed 80 trials
+Completed 120 trials
+Completed 160 trials
+Completed 200 trials
+wald_fixed 129 200 0.5765211307549043 0.7080137245956883
+wald_anytime 2 200 0.0027466581335444384 0.035721761716176796
+bonf_wald_fixed 195 200 0.942821659593358 0.9892752803482386
+bonf_wald_anytime 100 200 0.43136085960389187 0.5686391403961081
+elevation_fixed 189 200 0.9042130012276914 0.9690146582965411
+elevation_anytime 139 200 0.6280144790202163 0.7546358436926496
+hoeffding 200 200 0.9811546736227335 1
+mp1 200 200 0.9811546736227335 1
+prpl 200 200 0.9811546736227335 1
+sign_or_precision 200 200 0.9811546736227335 1
+precision 200 200 0.9811546736227335 1

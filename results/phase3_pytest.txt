@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /home/premliorate/projects/pp_eb_shap/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/premliorate/projects/pp_eb_shap
+configfile: pytest.ini
+plugins: ament-xmllint-0.17.5, ament-lint-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, ament-pep257-0.17.5, platformdirs-4.16.0
+collecting ... collected 8 items
+
+tests/test_correctness.py::test_T1_chan_and_parallel_axis PASSED         [ 12%]
+tests/test_correctness.py::test_T2_partition_invariance PASSED           [ 25%]
+tests/test_correctness.py::test_T3_seed_streams_and_birthday_collisions PASSED [ 37%]
+tests/test_correctness.py::test_T4_telescoping_and_paired_units PASSED   [ 50%]
+tests/test_correctness.py::test_T5_backend_consistency PASSED            [ 62%]
+tests/test_correctness.py::test_T6_bounds_predictability_and_retirement PASSED [ 75%]
+tests/test_correctness.py::test_T7_no_driver_collection PASSED           [ 87%]
+tests/test_correctness.py::test_T8_saved_extractor_parity_and_constant_column PASSED [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.11/site-packages/pyspark/ml/image.py:31
+  /home/premliorate/projects/pp_eb_shap/.venv/lib/python3.11/site-packages/pyspark/ml/image.py:31: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives
+    from distutils.version import LooseVersion
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 1 warning in 29.07s =========================

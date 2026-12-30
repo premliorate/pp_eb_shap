@@ -1,0 +1,7 @@
+{
+  "completed_cells": 20,
+  "driver_oom": false,
+  "sampling_ms": 20,
+  "held_out_at_max": 141,
+  "rss": "Python driver + local JVM, excludes workers"
+}

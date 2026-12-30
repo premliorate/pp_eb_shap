@@ -1,0 +1,218 @@
+[
+  {
+    "backend": "sequential",
+    "max_residual": 2.220446049250313e-16,
+    "units": 37,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 11,
+    "f_evaluations": 777,
+    "raw_sample_bytes": 5920
+  },
+  {
+    "backend": "A",
+    "max_residual": 1.1102230246251565e-16,
+    "units": 37,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 11,
+    "f_evaluations": 814,
+    "raw_sample_bytes": 5920,
+    "sql_shuffle_read_bytes": 16223,
+    "sql_shuffle_write_bytes": 16223,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  },
+  {
+    "backend": "B",
+    "max_residual": 1.1102230246251565e-16,
+    "units": 37,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 11,
+    "f_evaluations": 777,
+    "raw_sample_bytes": 5920,
+    "sql_shuffle_read_bytes": 0,
+    "sql_shuffle_write_bytes": 0,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "reduction_edge_bytes": 1104,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  },
+  {
+    "backend": "sequential",
+    "max_residual": 5.551115123125783e-17,
+    "units": 37,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": true,
+    "evaluations_per_instance_unit": 20,
+    "f_evaluations": 1443,
+    "raw_sample_bytes": 5920
+  },
+  {
+    "backend": "A",
+    "max_residual": 2.220446049250313e-16,
+    "units": 37,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": true,
+    "evaluations_per_instance_unit": 20,
+    "f_evaluations": 1480,
+    "raw_sample_bytes": 5920,
+    "sql_shuffle_read_bytes": 27296,
+    "sql_shuffle_write_bytes": 27296,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  },
+  {
+    "backend": "B",
+    "max_residual": 5.551115123125783e-17,
+    "units": 37,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": true,
+    "evaluations_per_instance_unit": 20,
+    "f_evaluations": 1443,
+    "raw_sample_bytes": 5920,
+    "sql_shuffle_read_bytes": 0,
+    "sql_shuffle_write_bytes": 0,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "reduction_edge_bytes": 1104,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  },
+  {
+    "backend": "sequential",
+    "max_residual": 5.551115123125783e-17,
+    "units": 37,
+    "k": 2,
+    "d_eff": 12,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 13,
+    "f_evaluations": 925,
+    "raw_sample_bytes": 7104
+  },
+  {
+    "backend": "A",
+    "max_residual": 1.1102230246251565e-16,
+    "units": 37,
+    "k": 2,
+    "d_eff": 12,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 13,
+    "f_evaluations": 962,
+    "raw_sample_bytes": 7104,
+    "sql_shuffle_read_bytes": 18250,
+    "sql_shuffle_write_bytes": 18250,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  },
+  {
+    "backend": "B",
+    "max_residual": 5.551115123125783e-17,
+    "units": 37,
+    "k": 2,
+    "d_eff": 12,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 13,
+    "f_evaluations": 925,
+    "raw_sample_bytes": 7104,
+    "sql_shuffle_read_bytes": 0,
+    "sql_shuffle_write_bytes": 0,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "reduction_edge_bytes": 1232,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  },
+  {
+    "backend": "sequential",
+    "max_residual": 5.551115123125783e-17,
+    "units": 37,
+    "k": 2,
+    "d_eff": 12,
+    "use_antithetic": true,
+    "evaluations_per_instance_unit": 24,
+    "f_evaluations": 1739,
+    "raw_sample_bytes": 7104
+  },
+  {
+    "backend": "A",
+    "max_residual": 5.551115123125783e-17,
+    "units": 37,
+    "k": 2,
+    "d_eff": 12,
+    "use_antithetic": true,
+    "evaluations_per_instance_unit": 24,
+    "f_evaluations": 1776,
+    "raw_sample_bytes": 7104,
+    "sql_shuffle_read_bytes": 31119,
+    "sql_shuffle_write_bytes": 31119,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  },
+  {
+    "backend": "B",
+    "max_residual": 5.551115123125783e-17,
+    "units": 37,
+    "k": 2,
+    "d_eff": 12,
+    "use_antithetic": true,
+    "evaluations_per_instance_unit": 24,
+    "f_evaluations": 1739,
+    "raw_sample_bytes": 7104,
+    "sql_shuffle_read_bytes": 0,
+    "sql_shuffle_write_bytes": 0,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "reduction_edge_bytes": 1232,
+    "partition_counts": [
+      19,
+      18
+    ],
+    "stage_id": 0,
+    "seed": 92
+  }
+]

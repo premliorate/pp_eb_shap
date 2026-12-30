@@ -1,0 +1,61 @@
+plot,seed,pilot_order,stopped_order,order_changed,membership_changed,sign_changes
+A,2027,Elevation → Soil type → Wilderness area,Soil type → Elevation → Fire point distance,True,True,2
+B,2027,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,0
+C,2027,Elevation → Soil type → Wilderness area,Elevation → Soil type → Fire point distance,True,True,2
+A,2028,Elevation → Soil type → Fire point distance,Soil type → Elevation → Fire point distance,True,False,1
+B,2028,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2028,Soil type → Elevation → Wilderness area,Elevation → Soil type → Fire point distance,True,True,1
+A,2029,Elevation → Soil type → Fire point distance,Soil type → Elevation → Fire point distance,True,False,1
+B,2029,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2029,Elevation → Soil type → Wilderness area,Elevation → Soil type → Fire point distance,True,True,1
+A,2030,Elevation → Soil type → Fire point distance,Soil type → Elevation → Fire point distance,True,False,1
+B,2030,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2030,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1
+A,2031,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,0
+B,2031,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2031,Elevation → Soil type → Wilderness area,Elevation → Soil type → Fire point distance,True,True,0
+A,2032,Soil type → Elevation → Wilderness area,Soil type → Elevation → Fire point distance,True,True,0
+B,2032,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,2
+C,2032,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,0
+A,2033,Soil type → Elevation → Wilderness area,Soil type → Elevation → Fire point distance,True,True,1
+B,2033,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,3
+C,2033,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1
+A,2034,Elevation → Soil type → Wilderness area,Soil type → Elevation → Fire point distance,True,True,0
+B,2034,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,0
+C,2034,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1
+A,2035,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,2
+B,2035,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,2
+C,2035,Elevation → Soil type → Wilderness area,Elevation → Soil type → Fire point distance,True,True,0
+A,2036,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,1
+B,2036,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2036,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,2
+A,2037,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,1
+B,2037,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,2
+C,2037,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,4
+A,2038,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,0
+B,2038,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,0
+C,2038,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1
+A,2039,Elevation → Soil type → Fire point distance,Soil type → Elevation → Fire point distance,True,False,0
+B,2039,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2039,Elevation → Soil type → Wilderness area,Elevation → Soil type → Fire point distance,True,True,1
+A,2040,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,1
+B,2040,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2040,Elevation → Soil type → Wilderness area,Elevation → Soil type → Fire point distance,True,True,1
+A,2041,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,1
+B,2041,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2041,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1
+A,2042,Soil type → Elevation → Wilderness area,Soil type → Elevation → Fire point distance,True,True,1
+B,2042,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,0
+C,2042,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1
+A,2043,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,1
+B,2043,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2043,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,0
+A,2044,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,0
+B,2044,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,1
+C,2044,Elevation → Soil type → Wilderness area,Elevation → Soil type → Fire point distance,True,True,1
+A,2045,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,2
+B,2045,Elevation → Soil type → Road distance,Elevation → Soil type → Road distance,False,False,0
+C,2045,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1
+A,2046,Soil type → Elevation → Fire point distance,Soil type → Elevation → Fire point distance,False,False,1
+B,2046,Elevation → Soil type → Hillshade 3 pm,Elevation → Soil type → Road distance,True,True,2
+C,2046,Elevation → Soil type → Fire point distance,Elevation → Soil type → Fire point distance,False,False,1

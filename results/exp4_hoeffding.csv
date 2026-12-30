@@ -1,0 +1,7 @@
+paired,tau,scope,units,evaluations,theoretical_only
+False,0.03,batch,22008,11026008,True
+False,0.02,batch,49518,24808518,True
+False,0.01,batch,198070,99233070,True
+True,0.03,batch,22008,20929608,True
+True,0.02,batch,49518,47091618,True
+True,0.01,batch,198070,188364570,True

@@ -1,0 +1,36 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/31 00:30:36 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/31 00:30:36 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+full False 8016000 7.117550619999747
+{'paired': False, 'tau': 0.03, 'method': 'mp6', 'scope': 'batch'} Counter({8000: 50}) 50 4.440827577000164
+{'paired': False, 'tau': 0.03, 'method': 'precision', 'scope': 'batch'} Counter({8000: 36, 4000: 14}) 50 4.2011241120017075
+{'paired': False, 'tau': 0.03, 'method': 'sign_or_precision', 'scope': 'batch'} Counter({2000: 50}) 50 2.2024470350006595
+{'paired': False, 'tau': 0.02, 'method': 'mp6', 'scope': 'batch'} Counter({16000: 49, 8000: 1}) 50 7.121741805000056
+{'paired': False, 'tau': 0.02, 'method': 'precision', 'scope': 'batch'} Counter({16000: 50}) 50 7.322131154998715
+{'paired': False, 'tau': 0.02, 'method': 'sign_or_precision', 'scope': 'batch'} Counter({2000: 50}) 50 2.135108485999808
+{'paired': False, 'tau': 0.01, 'method': 'mp6', 'scope': 'batch'} Counter({16000: 50}) 0 7.176519839000321
+{'paired': False, 'tau': 0.01, 'method': 'precision', 'scope': 'batch'} Counter({16000: 50}) 0 7.381903807001436
+{'paired': False, 'tau': 0.01, 'method': 'sign_or_precision', 'scope': 'batch'} Counter({4000: 49, 8000: 1}) 50 3.543665459999829
+full True 15216000 10.710956147000616
+{'paired': True, 'tau': 0.03, 'method': 'mp6', 'scope': 'batch'} Counter({8000: 50}) 50 6.222686033999707
+{'paired': True, 'tau': 0.03, 'method': 'precision', 'scope': 'batch'} Counter({8000: 28, 4000: 22}) 50 5.396367999999711
+{'paired': True, 'tau': 0.03, 'method': 'sign_or_precision', 'scope': 'batch'} Counter({2000: 49, 1000: 1}) 50 2.538918926000406
+{'paired': True, 'tau': 0.02, 'method': 'mp6', 'scope': 'batch'} Counter({16000: 47, 8000: 3}) 50 10.373241694000171
+{'paired': True, 'tau': 0.02, 'method': 'precision', 'scope': 'batch'} Counter({16000: 45, 8000: 5}) 50 10.253562701000192
+{'paired': True, 'tau': 0.02, 'method': 'sign_or_precision', 'scope': 'batch'} Counter({2000: 50}) 50 2.4332818790007877
+{'paired': True, 'tau': 0.01, 'method': 'mp6', 'scope': 'batch'} Counter({16000: 50}) 0 10.609440200998506
+{'paired': True, 'tau': 0.01, 'method': 'precision', 'scope': 'batch'} Counter({16000: 50}) 0 10.581091028998344
+{'paired': True, 'tau': 0.01, 'method': 'sign_or_precision', 'scope': 'batch'} Counter({4000: 50}) 50 3.9197542860001704
+matched False 634 317634 0.054019051832570116
+matched False 1268 635268 0.02667917958031939
+matched False 2536 1270536 0.014498591091767953
+matched False 5072 2541072 0.008381620838051638
+matched False 10144 5082144 0.005283996176978879
+matched False 15850 7940850 0.004008163239780738
+matched True 334 317634 0.11808049388108487
+matched True 668 635268 0.05044245086176426
+matched True 1336 1270536 0.024834503149031253
+matched True 2672 2541072 0.01337666846357421
+matched True 5344 5082144 0.007766278917406383
+matched True 8350 7940850 0.005505427114336559

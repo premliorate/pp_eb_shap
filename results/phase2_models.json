@@ -1,0 +1,371 @@
+{
+  "status": "PASS",
+  "spark_app": "local-1798656127560",
+  "splits": {
+    "train": {
+      "rows": 347233,
+      "positive": 148740
+    },
+    "test": {
+      "rows": 74054,
+      "positive": 31649
+    },
+    "val": {
+      "rows": 73854,
+      "positive": 31451
+    }
+  },
+  "seeds": {
+    "master": 2026,
+    "split": 2027,
+    "background": 2028,
+    "model": 2029,
+    "coverage": 2030,
+    "explanation": 2031,
+    "parity": 2032
+  },
+  "positive_cover_type": 1,
+  "f1_definition": "binary, positive class",
+  "roc_num_bins": 0,
+  "grouped": {
+    "d": 54,
+    "d_eff": 12,
+    "columns": [
+      "x00",
+      "x01",
+      "x02",
+      "x03",
+      "x04",
+      "x05",
+      "x06",
+      "x07",
+      "x08",
+      "x09",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "x20",
+      "x21",
+      "x22",
+      "x23",
+      "x24",
+      "x25",
+      "x26",
+      "x27",
+      "x28",
+      "x29",
+      "x30",
+      "x31",
+      "x32",
+      "x33",
+      "x34",
+      "x35",
+      "x36",
+      "x37",
+      "x38",
+      "x39",
+      "x40",
+      "x41",
+      "x42",
+      "x43",
+      "x44",
+      "x45",
+      "x46",
+      "x47",
+      "x48",
+      "x49",
+      "x50",
+      "x51",
+      "x52",
+      "x53"
+    ],
+    "names": [
+      "Elevation",
+      "Aspect",
+      "Slope",
+      "Horizontal_Distance_To_Hydrology",
+      "Vertical_Distance_To_Hydrology",
+      "Horizontal_Distance_To_Roadways",
+      "Hillshade_9am",
+      "Hillshade_Noon",
+      "Hillshade_3pm",
+      "Horizontal_Distance_To_Fire_Points",
+      "Wilderness_Area",
+      "Soil_Type"
+    ],
+    "feature_groups": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ],
+      [
+        10,
+        11,
+        12,
+        13
+      ],
+      [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    ]
+  },
+  "model_config": {
+    "primary": "RandomForestClassifier",
+    "secondary": "LogisticRegression",
+    "enable_mlp": true,
+    "lr": {
+      "maxIter": 75,
+      "regParam": 0.001
+    },
+    "rf": {
+      "numTrees": 20,
+      "maxDepth": 8,
+      "minInstancesPerNode": 5
+    },
+    "mlp": {
+      "layers": [
+        10,
+        16,
+        2
+      ],
+      "maxIter": 50,
+      "blockSize": 128
+    }
+  },
+  "parity_rows": 1000,
+  "parity_tolerance": 1e-06,
+  "models": [
+    {
+      "model": "LogisticRegressionModel",
+      "d": 10,
+      "path": "data_cache/phase2/models/lr_d10",
+      "fit_seconds": 2.8517066040003556,
+      "max_abs_diff": 2.220446049250313e-16,
+      "roc_auc": 0.836966926410926,
+      "accuracy": 0.7666432603235477,
+      "f1": 0.7245133829648169,
+      "weighted_f1": 0.7663624898739392,
+      "confusion": {
+        "tn": 34049,
+        "fp": 8356,
+        "fn": 8925,
+        "tp": 22724
+      }
+    },
+    {
+      "model": "RandomForestClassificationModel",
+      "d": 10,
+      "path": "data_cache/phase2/models/rf_d10",
+      "fit_seconds": 3.983389372999227,
+      "max_abs_diff": 3.3306690738754696e-16,
+      "roc_auc": 0.8759804085439052,
+      "accuracy": 0.7957571501877009,
+      "f1": 0.757172443688089,
+      "weighted_f1": 0.7953026094777218,
+      "confusion": {
+        "tn": 35348,
+        "fp": 7057,
+        "fn": 8068,
+        "tp": 23581
+      }
+    },
+    {
+      "model": "MultilayerPerceptronClassificationModel",
+      "d": 10,
+      "path": "data_cache/phase2/models/mlp_d10",
+      "fit_seconds": 5.977653546999136,
+      "max_abs_diff": 4.440892098500626e-16,
+      "roc_auc": 0.8545416172064493,
+      "accuracy": 0.7812812272125746,
+      "f1": 0.7420818802847179,
+      "weighted_f1": 0.781051937523128,
+      "confusion": {
+        "tn": 34556,
+        "fp": 7849,
+        "fn": 8348,
+        "tp": 23301
+      }
+    },
+    {
+      "model": "LogisticRegressionModel",
+      "d": 14,
+      "path": "data_cache/phase2/models/lr_d14",
+      "fit_seconds": 2.4862356650010042,
+      "max_abs_diff": 2.220446049250313e-16,
+      "roc_auc": 0.8375915140623091,
+      "accuracy": 0.7683987360574716,
+      "f1": 0.7272727272727273,
+      "weighted_f1": 0.7682003953948352,
+      "confusion": {
+        "tn": 34035,
+        "fp": 8370,
+        "fn": 8781,
+        "tp": 22868
+      }
+    },
+    {
+      "model": "RandomForestClassificationModel",
+      "d": 14,
+      "path": "data_cache/phase2/models/rf_d14",
+      "fit_seconds": 3.456269931000861,
+      "max_abs_diff": 2.220446049250313e-16,
+      "roc_auc": 0.8754041311279224,
+      "accuracy": 0.7949604342776893,
+      "f1": 0.7547962017957496,
+      "weighted_f1": 0.7943201106047315,
+      "confusion": {
+        "tn": 35500,
+        "fp": 6905,
+        "fn": 8279,
+        "tp": 23370
+      }
+    },
+    {
+      "model": "LogisticRegressionModel",
+      "d": 30,
+      "path": "data_cache/phase2/models/lr_d30",
+      "fit_seconds": 3.4208034230014164,
+      "max_abs_diff": 3.3306690738754696e-16,
+      "roc_auc": 0.8385837068694174,
+      "accuracy": 0.7681421665271289,
+      "f1": 0.7281507283090564,
+      "weighted_f1": 0.7680771995064327,
+      "confusion": {
+        "tn": 33889,
+        "fp": 8516,
+        "fn": 8654,
+        "tp": 22995
+      }
+    },
+    {
+      "model": "RandomForestClassificationModel",
+      "d": 30,
+      "path": "data_cache/phase2/models/rf_d30",
+      "fit_seconds": 2.9431516969998484,
+      "max_abs_diff": 3.3306690738754696e-16,
+      "roc_auc": 0.8554039604222211,
+      "accuracy": 0.7731385205390661,
+      "f1": 0.7255888406128516,
+      "weighted_f1": 0.7720023980851974,
+      "confusion": {
+        "tn": 35043,
+        "fp": 7362,
+        "fn": 9438,
+        "tp": 22211
+      }
+    },
+    {
+      "model": "LogisticRegressionModel",
+      "d": 54,
+      "path": "data_cache/phase2/models/lr_d54",
+      "fit_seconds": 3.6797367170001962,
+      "max_abs_diff": 3.3306690738754696e-16,
+      "roc_auc": 0.849033421803369,
+      "accuracy": 0.7758392524374106,
+      "f1": 0.7331790272285981,
+      "weighted_f1": 0.7753008715944373,
+      "confusion": {
+        "tn": 34647,
+        "fp": 7758,
+        "fn": 8842,
+        "tp": 22807
+      }
+    },
+    {
+      "model": "RandomForestClassificationModel",
+      "d": 54,
+      "path": "data_cache/phase2/models/rf_d54",
+      "fit_seconds": 3.021094333000292,
+      "max_abs_diff": 2.220446049250313e-16,
+      "roc_auc": 0.8575264567107992,
+      "accuracy": 0.7829961919680233,
+      "f1": 0.7448153206085051,
+      "weighted_f1": 0.7828508845430171,
+      "confusion": {
+        "tn": 34532,
+        "fp": 7873,
+        "fn": 8197,
+        "tp": 23452
+      }
+    }
+  ],
+  "zero_variance": {
+    "constant_std": 0.0,
+    "max_abs_scaled": 0.0,
+    "numpy_scale": 0.0,
+    "rows": 40,
+    "max_abs_diff": 1.1102230246251565e-16
+  }
+}

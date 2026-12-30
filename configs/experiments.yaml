@@ -1,0 +1,80 @@
+seeds:
+  master: 2026
+  split: 2027
+  background: 2028
+  model: 2029
+  coverage: 2030
+  explanation: 2031
+  parity: 2032
+
+spark:
+  master: "local[*]"
+  driver_memory: "4g"
+  shuffle_partitions: 8
+
+data:
+  cache: data_cache
+  classes: [1, 2]
+  positive_class: 1
+  split_fractions: [0.7, 0.15, 0.15]  # train, validation, test
+  background_exact: 250
+  background_scalability: 1000
+  raw_dimensions: [10, 14, 30, 54]
+  # Half-open, zero-based column ranges. Columns 0..9 are singleton players.
+  semantic_groups:
+    Wilderness_Area: [10, 14]
+    Soil_Type: [14, 54]
+
+models:
+  primary: RandomForestClassifier
+  secondary: LogisticRegression
+  enable_mlp: true
+  lr: {maxIter: 75, regParam: 0.001}
+  rf: {numTrees: 20, maxDepth: 8, minInstancesPerNode: 5}
+  mlp: {layers: [10, 16, 2], maxIter: 50, blockSize: 128}
+
+shap:
+  bound: Block-PrPl-EB
+  scope: batch
+  delta: 0.05
+  eb_c: 0.75
+  m_schedule: [100, 500, 1000, 2000, 4000, 8000, 16000]  # pilot first
+  stop_mode: precision  # or sign_or_precision
+  use_antithetic: false
+  chunk_size: 64
+  partitions: 8
+  exact_max_players: 12
+
+backend_a_caps:
+  max_d: 10
+  max_k: 20
+  max_m: 5000
+
+exp1:
+  m_grid: [100, 250, 500, 1000, 2500, 5000, 10000]
+exp2:
+  repetitions: 200
+  fixed_m: 2000
+  tau: 0.02
+  wald_start: 100
+  scope: single
+exp3:
+  cores: [1, 2, 4, 8]
+  partitions: [1, 2, 4, 8, 16, 32]
+  k: 20
+  m: 5000
+  d: 10
+exp4:
+  k: 50
+  tau_grid: [0.03, 0.02, 0.01]
+  stop_modes: [precision, sign_or_precision]
+  antithetic_grid: [false, true]
+exp5:
+  row_grid: [50000, 100000, 250000, 495000]
+  feature_modes: [raw, grouped]
+  k: 5
+  m: 500
+  partitions: [4, 8]
+case_study:
+  feature_mode: grouped
+  target_probabilities: [0.95, 0.51, 0.06]

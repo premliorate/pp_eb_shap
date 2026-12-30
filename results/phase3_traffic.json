@@ -1,0 +1,46 @@
+{
+  "test": "T5",
+  "backend_a": {
+    "units": 1600,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 11,
+    "f_evaluations": 35200,
+    "raw_sample_bytes": 256000,
+    "sql_shuffle_read_bytes": 628087,
+    "sql_shuffle_write_bytes": 628087,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "partition_counts": [
+      400,
+      400,
+      400,
+      400
+    ],
+    "stage_id": 0,
+    "seed": 301
+  },
+  "backend_b": {
+    "units": 1600,
+    "k": 2,
+    "d_eff": 10,
+    "use_antithetic": false,
+    "evaluations_per_instance_unit": 11,
+    "f_evaluations": 33600,
+    "raw_sample_bytes": 256000,
+    "sql_shuffle_read_bytes": 0,
+    "sql_shuffle_write_bytes": 0,
+    "rdd_shuffle_read_bytes": 0,
+    "rdd_shuffle_write_bytes": 0,
+    "reduction_edge_bytes": 2212,
+    "partition_counts": [
+      400,
+      400,
+      400,
+      400
+    ],
+    "stage_id": 0,
+    "seed": 302
+  }
+}

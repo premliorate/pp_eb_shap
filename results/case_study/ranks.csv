@@ -1,0 +1,37 @@
+plot,feature,pilot,final,pilot_rank,final_rank,flip,final_status
+A,Elevation,0.1546161504492531,0.13528415712883549,2,2,False,Certified Positive
+A,Aspect,0.008220800594825177,0.009225946324490829,7,7,False,Statistically Ambiguous
+A,Slope,0.00041990328039373303,0.00026347622702086013,12,12,False,Statistically Ambiguous
+A,Water distance H,0.018417868439292155,0.017453958229798394,6,6,False,Certified Positive
+A,Water distance V,0.00789298275445816,0.008371380114703673,8,9,False,Statistically Ambiguous
+A,Road distance,0.029967917650286682,0.030124277236816672,5,5,False,Certified Positive
+A,Hillshade 9 am,0.0009975551790629411,0.001371707667872767,10,10,False,Statistically Ambiguous
+A,Hillshade noon,0.007890097800283326,0.008611665496232601,9,8,False,Statistically Ambiguous
+A,Hillshade 3 pm,0.0006485349554709059,0.0004587119292166341,11,11,False,Statistically Ambiguous
+A,Fire point distance,0.05902668677789931,0.05402139851003641,3,3,False,Certified Positive
+A,Wilderness area,0.041912773967689554,0.04495693329639878,4,4,False,Certified Positive
+A,Soil type,0.15481521257978687,0.14533499829011703,1,1,False,Certified Positive
+B,Elevation,0.14216174364585812,0.11562288974607321,1,1,False,Certified Positive
+B,Aspect,0.0014824501998843627,0.0010761521419860392,9,9,False,Statistically Ambiguous
+B,Slope,-0.0015379971842850574,-0.0015139693095825965,8,7,False,Statistically Ambiguous
+B,Water distance H,-5.5979863993930166e-05,0.0010020929502479875,12,10,True,Statistically Ambiguous
+B,Water distance V,-0.002032034101052134,-0.00250015817496522,7,6,False,Statistically Ambiguous
+B,Road distance,-0.00808105291807028,-0.01128464847415889,3,3,False,Certified Negative
+B,Hillshade 9 am,0.00044539504461590506,0.0004345728701719725,10,12,False,Statistically Ambiguous
+B,Hillshade noon,0.0061816820608217,0.0039709353228721735,4,5,False,Statistically Ambiguous
+B,Hillshade 3 pm,0.005687878441957984,0.007718385224086314,5,4,False,Certified Positive
+B,Fire point distance,-0.0030148941880649184,-0.0015126143213329796,6,8,False,Statistically Ambiguous
+B,Wilderness area,6.962780596836762e-05,0.0006907461399600234,11,11,False,Statistically Ambiguous
+B,Soil type,-0.03733023417259808,-0.04175778823787482,2,2,False,Certified Negative
+C,Elevation,-0.1330933198536514,-0.15696520948781972,1,1,False,Certified Negative
+C,Aspect,-0.0021966546531098246,-0.0015661487952305232,10,10,False,Statistically Ambiguous
+C,Slope,-0.002444909611192046,-0.0026875021501395605,7,8,False,Statistically Ambiguous
+C,Water distance H,0.0032272058525573697,0.005353036774117274,6,5,False,Certified Positive
+C,Water distance V,-0.002269292259241821,-0.0025279812735663487,9,9,False,Statistically Ambiguous
+C,Road distance,0.006207253143847957,0.005213549318386777,5,6,False,Statistically Ambiguous
+C,Hillshade 9 am,0.0006213417664156394,0.000833753498449211,12,11,False,Statistically Ambiguous
+C,Hillshade noon,-0.0015951307174926497,0.0007722435857900371,11,12,True,Statistically Ambiguous
+C,Hillshade 3 pm,-0.002343068708243876,-0.003118158234734292,8,7,False,Statistically Ambiguous
+C,Fire point distance,-0.01842771583490064,-0.015582196450899121,3,3,False,Certified Negative
+C,Wilderness area,-0.011178007996895804,-0.01145155174210332,4,4,False,Certified Negative
+C,Soil type,-0.11726334270865411,-0.13105946551637043,2,2,False,Certified Negative
