@@ -1,0 +1,6 @@
+.venv/
+data_cache/
+_spark_tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
