@@ -1,0 +1,18 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13420H",
+  "os": "Ubuntu 24.04.4 LTS",
+  "kernel": "7.0.0-28-generic",
+  "python": "3.11.18",
+  "numpy": "1.26.4",
+  "spark": "3.5.3",
+  "ram": 16443658240,
+  "physical": 8,
+  "logical": 12,
+  "java": "17.0.21.1+2-1-24.04.1-Ubuntu",
+  "java_home": "/usr/lib/jvm/java-17-openjdk-amd64",
+  "model_seed": 2029,
+  "split_seed": 2027,
+  "sample_seed": 2028,
+  "shap_seed": 2031,
+  "coverage_seed": 6023
+}

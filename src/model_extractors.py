@@ -125,4 +125,58 @@ def extract_model(pipeline) -> NumpyPredictor:
         return NumpyPredictor(offset, scale, "rf", tuple(flatten_tree(t) for t in model.trees))
     if isinstance(model, MultilayerPerceptronClassificationModel):
         return NumpyPredictor(offset, scale, "mlp", mlp_layers(model))
+    from pyspark.ml.classification import GBTClassificationModel, LinearSVCModel
+    if isinstance(model, LinearSVCModel):
+        if model.getThreshold() != 0:
+            raise ValueError("BD-23 assumes the default zero decision threshold")
+        return MarginPredictor(offset, scale, "svc", (model.coefficients.toArray(), model.intercept))
+    if isinstance(model, GBTClassificationModel):
+        trees = tuple(regression_tree(t) for t in model.trees)
+        return MarginPredictor(offset, scale, "gbt", (np.array(model.treeWeights), trees))
     raise TypeError(type(model))
+
+
+@dataclass(frozen=True)
+class MarginPredictor(NumpyPredictor):
+    """Spark rawPrediction[1]. SVM outputs a bounded ranking score, not a calibration."""
+
+    def margin(self, x):
+        x = np.asarray(x, dtype=np.float64)
+        if x.ndim != 2 or x.shape[1] != self.scale.size:
+            raise ValueError("Feature matrix does not match classifier")
+        x = (x - self.offset) * self.scale
+        weights, terms = self.params
+        if self.kind == "svc":
+            return x @ weights + terms
+        score = np.zeros(len(x))
+        for weight, tree in zip(weights, terms, strict=True):
+            score += weight * tree.score(x)
+        return score
+
+    def __call__(self, x):
+        margin = self.margin(x)
+        if self.kind == "gbt":
+            return expit(2.0 * margin)
+        return np.clip(expit(margin), np.nextafter(0., 1.), np.nextafter(1., 0.))
+
+
+def regression_tree(tree):
+    """GBT trees predict signed real residuals, unlike RF class distributions."""
+    nodes = []
+
+    def visit(node):
+        i = len(nodes)
+        nodes.append(None)
+        if node.numDescendants() == 0:
+            nodes[i] = (i, i, -1, 0., node.prediction())
+        else:
+            split = node.split()
+            if split.getClass().getSimpleName() != "ContinuousSplit":
+                raise ValueError("Pass numeric columns without nominal Spark metadata")
+            nodes[i] = (visit(node.leftChild()), visit(node.rightChild()),
+                        split.featureIndex(), split.threshold(), 0.)
+        return i
+
+    visit(tree._java_obj.rootNode())
+    return FlatTree(*(np.ascontiguousarray(col, dtype=np.int32 if j < 3 else np.float64)
+                      for j, col in enumerate(zip(*nodes))))

@@ -1,0 +1,8002 @@
+{
+  "17373732138485191032": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "16049759319638999481": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "1539112708073273040": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "4883975932062375037": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "3905958833918357717": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8543374744991650543": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15700220754427578242": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "11376390118252917067": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "6608705467203390939": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17481133244320132742": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "15498138725545546757": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "11252182557457629188": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "9028842908194713288": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "6413399109325938903": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "14061111978008612239": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "9368009808422669801": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15636737337801655350": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "18116682469555064117": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12473274959438825667": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "5951240142314448661": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "1363096822805875679": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3948071310134623707": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17516951116194911171": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "5901680161721557812": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "14191173741868011021": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "3364631562351181595": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3094034101494499753": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "3804701556728623955": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "13941730381356348263": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "8547750671793049097": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "731679285087263444": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8134078411846321073": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "11474581539977075790": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "4080748742902607791": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "14454032511229976111": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "15771445860216255560": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "7102495578709208700": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "6904525573480764353": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "7665849090702374327": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "3811873008941081629": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "2836368148804847076": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8853148485824284138": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "13116029299720131319": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "16794767132482263363": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "7719225921483635748": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "3321056034629359001": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "8093111274234616255": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "13914401214829301803": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "7766653210252449346": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "10904830905054081614": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "13954050544358727289": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "4882536946170211678": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "7395628305579437848": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12342768330644786724": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "15530416508647234803": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "4829290070947110470": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "184553304076493775": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15983120158664013901": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "16626781521259395030": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "13226130900952724565": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "5109159635991095743": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "1062997969209987476": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "5563606104879073494": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "1761360225140343916": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "18213990250211914602": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17412225593080956916": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15100270906985119902": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "13123187632488710274": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8554302363516584225": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "9829815362601756722": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "11790821186386924811": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "10795925025691707196": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "13663323463773916294": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17675214940617966918": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "157005268253637983": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "7559225536082026030": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "6706270335789805240": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "16264003727364630695": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "18310893283096996807": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "10571204866060716147": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "3867034827296551335": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "8124683025333115919": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "14975499061968381996": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "226532223769412663": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "12142114805946277041": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "3827938660791758304": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15873095461091062675": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "5764000592034647334": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "13765364362250988534": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "308727925774808569": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8325251140671569692": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "2715874088382418506": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12909920087450472503": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "6881434093191816000": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "5423967120355506491": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "2048160939707058179": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15213015590315948603": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "11413664338177602705": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3997464203081136405": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "5727702913875815870": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "5570170425554618829": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17027892529082604250": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3478794242522061764": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "8142035575396982786": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "1347663990477306591": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "10670955178335153510": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "18145339511980068232": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "9318509916908962288": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "10399847669331190165": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "16793790248971788305": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "16018847481717093604": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "16925483732182169859": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15160717389363086118": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "2149442148154105465": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "14848030814861594399": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "9325789484388051319": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "10317959894425793473": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8899878145261627390": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "15705815614223720546": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "12727877716576485737": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "9844967494977692594": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8326409749049362409": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8882842953173450184": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "9389890807319359257": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3221880118238317957": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "5482122278140569889": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "8435560325708573799": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "8178924949616925548": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17712784776582710441": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "5344967999673540299": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "6068495356309342656": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "2382345453378842609": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "4792712164122213577": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12703766484874223956": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3312051640778640396": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "10513712901985641145": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "18374438632011509784": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12495512498561361911": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "571764321244317539": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15730199987813786771": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "18363499245876154491": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15737552340179588316": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "358971696499249802": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "16433667028685630094": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "9006088850031519646": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8058528212129553965": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "7276644763937406118": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "9863049734279987306": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "1168607566098247563": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8531434770973764052": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "7032959378603382090": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "14244087478071255628": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "2538359194918720557": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17388939910955937979": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "14526485594047523129": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12016625039115420610": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "4666661669827491658": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3467212896710123993": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "8725253195890946793": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "18293875201408514195": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12965789377874216419": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "2257100949333956642": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "5667137931999508186": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "15886783983791298068": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "18037828082523265342": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "2897981171322557644": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "16673137840976341963": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "10917807352386114007": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "16937090144494210577": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "11777987330648240020": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "4300324953541521384": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "14129931534894107239": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "16202201651947718912": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "9211060088372737077": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "14022863299133223177": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "17833699782392062904": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "18040614060853364112": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3647210829909742552": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15663209709976043913": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "17681371220927842223": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "9294346131197403009": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "374939677307902322": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "4664694326291473296": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "2727951162905373089": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "1669378232880257368": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "10950357142192376551": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "15683233528745357205": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "14482952866120228004": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      8000,
+      1
+    ]
+  },
+  "4002207557694756973": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "3619993185139132923": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "14606991035804076206": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "8719909399115975869": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "13318472439361094555": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "12179130273331380239": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      0,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "15631753534380616212": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "1415409509835717124": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "13173994401784335095": {
+    "wald_fixed": [
+      0,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "6933103385192249201": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "9038849904039053164": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      0,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  },
+  "4145862724816724053": {
+    "wald_fixed": [
+      1,
+      2000
+    ],
+    "wald_anytime": [
+      0,
+      2000
+    ],
+    "bonf_wald_fixed": [
+      1,
+      2000
+    ],
+    "bonf_wald_anytime": [
+      1,
+      2000
+    ],
+    "hoeffding": [
+      1,
+      2000
+    ],
+    "mp1": [
+      1,
+      2000
+    ],
+    "prpl": [
+      1,
+      2000
+    ],
+    "sign_or_precision": [
+      1,
+      2000,
+      1
+    ],
+    "precision": [
+      1,
+      16000,
+      1
+    ]
+  }
+}

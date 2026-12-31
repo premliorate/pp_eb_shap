@@ -1,0 +1,435 @@
+{
+  "libraries": {
+    "pyspark": "3.5.3",
+    "numpy": "1.26.4",
+    "pandas": "3.0.6",
+    "scipy": "1.17.1",
+    "pyarrow": "17.0.0",
+    "psutil": "7.2.2",
+    "matplotlib": "3.11.2",
+    "python-docx": "1.2.0"
+  },
+  "artifacts": {
+    "NSL": {
+      "membership": "924b097d550b047ae461c903a4ef7ff4cc8391a4e710d4fdaad7b4f4cf98c1d3",
+      "sample": "0fe37ec3dcc443e47f6df80f039bff5aa48f69ef24e6117aca67fdb5b2edb2d0",
+      "models": {
+        "model_full_GBT": {
+          "uid": "PipelineModel_81fc9971be18",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_5db509988555",
+            "GBTClassifier_ddc7d77b2873"
+          ],
+          "params": {
+            "seed": 2029,
+            "maxIter": 6,
+            "maxDepth": 3,
+            "stepSize": 0.1,
+            "maxMemoryInMB": 128,
+            "maxBins": 32
+          },
+          "files": {
+            "stages/1_GBTClassifier_ddc7d77b2873/treesMetadata/part-00000-30538dac-306f-484b-8a96-57ae5cf8d7f3-c000.snappy.parquet": "c1e93820a23af4427098e397d90a7cc50b98ebbd229734f79b49c1d648f1e942",
+            "stages/1_GBTClassifier_ddc7d77b2873/data/part-00000-18efca55-e42e-4123-8cc7-8c6780c8cbb4-c000.snappy.parquet": "671a5f43560669bc0a34464883f5a2a89a288ef65898a1cc153b356185b92b14",
+            "stages/1_GBTClassifier_ddc7d77b2873/metadata/part-00000": "3a63d1fd5d5516e4097707cb163490321d606fc498c6346e285df2b387032e3d",
+            "stages/0_VectorAssembler_5db509988555/metadata/part-00000": "c6c4596b72dc472e8e2c02106ccb766aa7a5e674549f965e2eaa8c2046e021a9",
+            "metadata/part-00000": "48a7b240021d605babdc2cb2393f1ea96560b0d328d29c558165cb34630aaae7"
+          }
+        },
+        "model_full_LR": {
+          "uid": "PipelineModel_419f589ee193",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_336036541ff6",
+            "StandardScaler_16e45f9ff8af",
+            "LogisticRegression_a7480b96718e"
+          ],
+          "params": {
+            "regParam": 0.01,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/0_VectorAssembler_336036541ff6/metadata/part-00000": "1d79b2608f2721b32d73e9978fdd854bd99db808bf9005f97bd1f4164c2a0c20",
+            "stages/2_LogisticRegression_a7480b96718e/data/part-00000-01d19299-fde6-4e87-967f-797ba81e74d8-c000.snappy.parquet": "199d84d7e6c2d2707f00c0322a1b01eb24a446f71f1c1e73616b5e5c341fb39a",
+            "stages/2_LogisticRegression_a7480b96718e/metadata/part-00000": "8d13451fcc1eeb086d5e91c4ea625b48b60e32755888f778a4e74882303f3d80",
+            "stages/1_StandardScaler_16e45f9ff8af/data/part-00000-c24d010c-0310-4c4a-807b-71aecd031ebb-c000.snappy.parquet": "819570f3eb165d9559518fa453e7d08e2b2f26eb75585729904e8625583bd1f4",
+            "stages/1_StandardScaler_16e45f9ff8af/metadata/part-00000": "82c8e8b9fc3f74c9433a3268459c9ddc88dc76bb11a0344817e1e9578db870ce",
+            "metadata/part-00000": "0894fecac2f8df00625f5f669ab2e49433bc5bf6a445b31727321ae3ccf1ab4e"
+          }
+        },
+        "model_full_SVC": {
+          "uid": "PipelineModel_5b872a66decc",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_bdf02e7e0f6a",
+            "StandardScaler_117460142ed1",
+            "LinearSVC_9317282bb698"
+          ],
+          "params": {
+            "regParam": 0.05,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/2_LinearSVC_9317282bb698/data/part-00000-e260b2d6-0cb4-4cd7-bf4b-47f30456f9f1-c000.snappy.parquet": "de125b336df94b9d56e40bdce0a63f421345b189b8a2e4b3b32d9aa3d435975c",
+            "stages/2_LinearSVC_9317282bb698/metadata/part-00000": "d78da260762a3296cd021ac40c1a14faeebe8cc2c4168d91ac9f60b5e06002c9",
+            "stages/1_StandardScaler_117460142ed1/data/part-00000-397c006a-15bb-483d-8679-d05ded037f6d-c000.snappy.parquet": "819570f3eb165d9559518fa453e7d08e2b2f26eb75585729904e8625583bd1f4",
+            "stages/1_StandardScaler_117460142ed1/metadata/part-00000": "61841ff1e626ce22d364ce17084ec796be1557f3e510361a12ba499e57de508f",
+            "stages/0_VectorAssembler_bdf02e7e0f6a/metadata/part-00000": "3e44833003d2a7145132637ca04acaeb23b2ca4233c224159ac39ecaeff72939",
+            "metadata/part-00000": "b22f898159e56ba3dae5bdbc6c42a9a735883b01f9e3412375a9048b1f05d56b"
+          }
+        },
+        "model_ten_GBT": {
+          "uid": "PipelineModel_7654b3cf2161",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_0d5a89ba1f36",
+            "GBTClassifier_8348ca1ffa57"
+          ],
+          "params": {
+            "maxIter": 6,
+            "maxDepth": 3,
+            "seed": 2029,
+            "stepSize": 0.1,
+            "maxMemoryInMB": 128,
+            "maxBins": 32
+          },
+          "files": {
+            "stages/0_VectorAssembler_0d5a89ba1f36/metadata/part-00000": "1dc8d2153e9a1f68987ea3c97e71af29e19e1b40a3bb6c5b7b023e03935150d4",
+            "stages/1_GBTClassifier_8348ca1ffa57/treesMetadata/part-00000-125b1762-e6e3-400e-8ab7-4c7624b4b149-c000.snappy.parquet": "f41fd4dc7c83a65e9bc46207e7ac8060cccc1ffb3ee3149d62ce4fe939f8fac8",
+            "stages/1_GBTClassifier_8348ca1ffa57/data/part-00000-642d144a-8d08-4af3-bef6-4f96079df126-c000.snappy.parquet": "56b254695017eaf9f920aa133613b6fa9ba5028a1d8b639b7daabbe8579a12a8",
+            "stages/1_GBTClassifier_8348ca1ffa57/metadata/part-00000": "77532bc5588f7556e2a386e1617045806c2099ab4ca31df687d5b27672705838",
+            "metadata/part-00000": "bbb6ceded2de273014c3a42097d39cd9771f6d41d735136935139f140d9b1b9d"
+          }
+        },
+        "model_ten_LR": {
+          "uid": "PipelineModel_54dbfd996fc5",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_2e60f60c2d8f",
+            "StandardScaler_766d4be878ca",
+            "LogisticRegression_b6f3aa227825"
+          ],
+          "params": {
+            "regParam": 0.01,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/1_StandardScaler_766d4be878ca/data/part-00000-462ab2a8-1f94-4518-864f-48e11e854b75-c000.snappy.parquet": "1246db0f44136668caa771fac4d8e234b5621be5d98b92fe9a6be5bbbece9290",
+            "stages/1_StandardScaler_766d4be878ca/metadata/part-00000": "4a1a836a2a7df0a2a786e46ca081e6cb1c49094d7004f4b23cdedd6310542ed7",
+            "stages/0_VectorAssembler_2e60f60c2d8f/metadata/part-00000": "58e2463190e4a2bcc07992f5408046c3a91d988814f5cc57aed7b9337ed72615",
+            "stages/2_LogisticRegression_b6f3aa227825/data/part-00000-7235cb8e-95e7-4b3b-84d5-928f4a810aa4-c000.snappy.parquet": "7208671bc72d6d0c092596eb67460464c6f10054a4a5a0c00be6bc90a199f081",
+            "stages/2_LogisticRegression_b6f3aa227825/metadata/part-00000": "a514c9091bc8428a03b5c8f08f2a429bc9285ab89d681cf85e81a71eabc0b1c8",
+            "metadata/part-00000": "cc86b6b1ecd772f3c72fd3af26a87b141b0155a4a3a7fba460a3514bf408d519"
+          }
+        },
+        "model_ten_SVC": {
+          "uid": "PipelineModel_d7f61260d613",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_62e93a7d6025",
+            "StandardScaler_b26e651aefac",
+            "LinearSVC_08f1976cba65"
+          ],
+          "params": {
+            "regParam": 0.05,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/2_LinearSVC_08f1976cba65/data/part-00000-692e5a90-c12d-4a6b-8f80-7984f81bb0bf-c000.snappy.parquet": "63753b98e63cf4f9c459617dc67eb6a2026a184c9fabce8060208e172a870b30",
+            "stages/2_LinearSVC_08f1976cba65/metadata/part-00000": "02fd3b9ab35cde2e135c4ccda968e20efbbe389bdf63d1ad56b468cce15b13f0",
+            "stages/0_VectorAssembler_62e93a7d6025/metadata/part-00000": "d7ef1b5a8b1574300a8f9eac0d459f914fba2421bbef1b8e3458a5e2c086c534",
+            "stages/1_StandardScaler_b26e651aefac/data/part-00000-9bd9566f-a86f-407a-8939-69171c54c0f4-c000.snappy.parquet": "1246db0f44136668caa771fac4d8e234b5621be5d98b92fe9a6be5bbbece9290",
+            "stages/1_StandardScaler_b26e651aefac/metadata/part-00000": "b42eb37dd8ae99322d95712e87d0960504c413888adffa0f97251328b44f3f76",
+            "metadata/part-00000": "155b8405221b59a846b0b0f9a6bd9dba03d0d71bb61b7ae2ec469107b9ca8a3f"
+          }
+        }
+      }
+    },
+    "UNSW": {
+      "membership": "8375bc0e82456b490d0469fa9ebfb9a7dc35670a91e398dc1fe935fc4332a9f7",
+      "sample": "8154b7a461d1b9674bff8337d66c8922ed1ad946482dbe88a43c2c225ce1a343",
+      "models": {
+        "model_full_GBT": {
+          "uid": "PipelineModel_b44a20090c21",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_3cf2549f9954",
+            "GBTClassifier_42af1db1e20f"
+          ],
+          "params": {
+            "maxDepth": 3,
+            "maxMemoryInMB": 128,
+            "maxBins": 32,
+            "stepSize": 0.1,
+            "maxIter": 6,
+            "seed": 2029
+          },
+          "files": {
+            "stages/1_GBTClassifier_42af1db1e20f/treesMetadata/part-00000-9cdfcd9b-d0c2-4a5a-939c-320b3547a4e1-c000.snappy.parquet": "9aeb0523b074424b9541945a21222412e136932c79a5d66884838f56bb9cc074",
+            "stages/1_GBTClassifier_42af1db1e20f/data/part-00000-a7c6e842-d2e3-45b2-8f1f-15c95d33e075-c000.snappy.parquet": "197ccf140dfb3e50087f4272a2a0717b650fcc128c440c1840481dd45740164b",
+            "stages/1_GBTClassifier_42af1db1e20f/metadata/part-00000": "8cb4dbedcad40391b5d76d6cd7d701df58983c05abdfe452fef8609ab4be9a86",
+            "stages/0_VectorAssembler_3cf2549f9954/metadata/part-00000": "71462fd01862cc4daad49b97962d589b487d444ca81f06d32382adbfaf53bd37",
+            "metadata/part-00000": "8593310bd9eef1718f0f640c056c63ee1009bac0c3157d7dba71dca873d3439d"
+          }
+        },
+        "model_full_LR": {
+          "uid": "PipelineModel_faef474ed217",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_f5d911eaba6d",
+            "StandardScaler_66c95f8779ac",
+            "LogisticRegression_4eb671eab3cd"
+          ],
+          "params": {
+            "maxIter": 20,
+            "regParam": 0.01
+          },
+          "files": {
+            "stages/1_StandardScaler_66c95f8779ac/data/part-00000-431efd91-4ad6-41f0-8bf7-604c66226f5f-c000.snappy.parquet": "851de86c2881cf20fd7c1932c781740d0ab013a144a8129374c21aa985d54b38",
+            "stages/1_StandardScaler_66c95f8779ac/metadata/part-00000": "39433bae29d29708d90da70bb73b3ab121c6bb27cfe392c04c8242f2b07075dd",
+            "stages/0_VectorAssembler_f5d911eaba6d/metadata/part-00000": "f898d6bd6808c265e9fdcf53713e080a8bc2d423015b823531ad74b66ae99696",
+            "stages/2_LogisticRegression_4eb671eab3cd/data/part-00000-487da2e9-409e-45c6-8eac-b127ca4330ab-c000.snappy.parquet": "1ed32e21490f81d454ed298fe92a4f004472e1afc04b73ca00ddeafed91dbc12",
+            "stages/2_LogisticRegression_4eb671eab3cd/metadata/part-00000": "5251b9e098fa66bf01f71acb04995b3b3a6d59139b5b95e44ef37c2d16866e3e",
+            "metadata/part-00000": "5b3cde754c0ccb04522060ebd01e98b05db52aaad14f645feb1a33d8b790442f"
+          }
+        },
+        "model_full_SVC": {
+          "uid": "PipelineModel_ae2392c3031b",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_8af678fc61e7",
+            "StandardScaler_32c86d93ed95",
+            "LinearSVC_efd036de9f6f"
+          ],
+          "params": {
+            "regParam": 0.05,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/2_LinearSVC_efd036de9f6f/data/part-00000-9063e881-6724-48a7-b4c1-9e5493a0d835-c000.snappy.parquet": "ba99d4108dde08fd86ea062bdec6a2a57044d3edcacf5a2fe0345d3db1f59fba",
+            "stages/2_LinearSVC_efd036de9f6f/metadata/part-00000": "6989e03750713f7a98e106c185f0d01c4ece5e505f61914a5374ae272580944e",
+            "stages/1_StandardScaler_32c86d93ed95/data/part-00000-4e381e48-feb6-4668-9319-bb70bf4c2d3a-c000.snappy.parquet": "851de86c2881cf20fd7c1932c781740d0ab013a144a8129374c21aa985d54b38",
+            "stages/1_StandardScaler_32c86d93ed95/metadata/part-00000": "ede5793a37d9ce469845bd61b24dcec0196db3b6e37431837e9e2ac1af47f2b4",
+            "stages/0_VectorAssembler_8af678fc61e7/metadata/part-00000": "fdffcc7035355b45efde9d4701c1d265b07d7a56ea3a7d1bf41bc4ab4f5f220e",
+            "metadata/part-00000": "a44c87a15af133cf1a6d9239c317d8176753a6a4f590500f41d0c557cdb198ae"
+          }
+        },
+        "model_ten_GBT": {
+          "uid": "PipelineModel_e76feee1c5bb",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_a0fdb37fc6a4",
+            "GBTClassifier_7daebb938cf5"
+          ],
+          "params": {
+            "seed": 2029,
+            "maxBins": 32,
+            "maxIter": 6,
+            "maxDepth": 3,
+            "stepSize": 0.1,
+            "maxMemoryInMB": 128
+          },
+          "files": {
+            "stages/1_GBTClassifier_7daebb938cf5/treesMetadata/part-00000-9ab92536-d056-409b-a567-418b186dbd0e-c000.snappy.parquet": "9b8a81c2f0ac684bc2bdc3e1b7d56c1086fe5c7dad7c8e8e8d5a21d0c2757e8b",
+            "stages/1_GBTClassifier_7daebb938cf5/data/part-00000-acbe49a1-780b-4f31-8b1b-b4f86b2e0fa4-c000.snappy.parquet": "8b59e28f684309027203e33552e0122d3b973761f4feead993988b7c33797004",
+            "stages/1_GBTClassifier_7daebb938cf5/metadata/part-00000": "10f5360a3a028e1ba37d2c5eb3ce25fb427f5b07f4c1f5ee57b53adcfdfeb971",
+            "stages/0_VectorAssembler_a0fdb37fc6a4/metadata/part-00000": "0a5e2b1c492f971d2676f3808ccc3bc72452bb61b2d1b87d53441fb80a77ea54",
+            "metadata/part-00000": "0ced5fcdc538e51c88024614bb448de2793e6e1a0525f5c3e7abe272cf7330cf"
+          }
+        },
+        "model_ten_LR": {
+          "uid": "PipelineModel_58becf10c309",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_53fb3345bfb9",
+            "StandardScaler_5ee519018dbc",
+            "LogisticRegression_9bc773366ec3"
+          ],
+          "params": {
+            "regParam": 0.01,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/0_VectorAssembler_53fb3345bfb9/metadata/part-00000": "96bb9581d080a6c013f4a50c46be40082bd5c60b1de3de0d00f38d9f78bc315a",
+            "stages/1_StandardScaler_5ee519018dbc/data/part-00000-a85dc3e8-d3d2-4b3c-bbff-437585b53a32-c000.snappy.parquet": "a19cd16b9bf974e98cf97213c9f1a2f86a92f32562bdd15aa1fb689c5e79b18a",
+            "stages/1_StandardScaler_5ee519018dbc/metadata/part-00000": "51d301da0ddaaa00490daed843ac78bb762445e506045f3b155a469e58cd3510",
+            "stages/2_LogisticRegression_9bc773366ec3/data/part-00000-273676b7-179c-4b12-8b12-7e574282ce80-c000.snappy.parquet": "1cf95033d59f62122d7182b704bb04d98f8a6965faf550057f38cf0e491b416c",
+            "stages/2_LogisticRegression_9bc773366ec3/metadata/part-00000": "bfe89ebf3357a25527a8cd783c2a755dcf134c2ecdb38aec12cc9b0a2084c89c",
+            "metadata/part-00000": "2a0727a51de27537ce057f9a1183fce2c7b55158b7e38556a350278d215e1748"
+          }
+        },
+        "model_ten_SVC": {
+          "uid": "PipelineModel_f9d0538a34cd",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_8763d7e5afbe",
+            "StandardScaler_bbd8f9d62734",
+            "LinearSVC_22249b5a2bd4"
+          ],
+          "params": {
+            "regParam": 0.05,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/1_StandardScaler_bbd8f9d62734/data/part-00000-57fa9373-3cd3-4afa-b34a-1789ebd435f3-c000.snappy.parquet": "a19cd16b9bf974e98cf97213c9f1a2f86a92f32562bdd15aa1fb689c5e79b18a",
+            "stages/1_StandardScaler_bbd8f9d62734/metadata/part-00000": "fa4d73671a5f4f5d29e6a2e25316259f6423609efb831b250390ffed388141d2",
+            "stages/0_VectorAssembler_8763d7e5afbe/metadata/part-00000": "874ed3ea3d481737a6d36516700cb2318835de6587162085c8a4e91a9fcc6c28",
+            "stages/2_LinearSVC_22249b5a2bd4/data/part-00000-904dc78f-86fe-4d86-860c-dc31829aff71-c000.snappy.parquet": "28f0ee53169433e8e78d8e351a0ea1324f29723075f1188a53b108e83b7347b0",
+            "stages/2_LinearSVC_22249b5a2bd4/metadata/part-00000": "5989e81b2ed37cb7a84842f9e245ff5ae115930e20f921867285baae6bd908f2",
+            "metadata/part-00000": "15e6cc3535fc4ffe95e556b32739dd0cf100055a04376b308370d05ef59c7930"
+          }
+        }
+      }
+    },
+    "CIC": {
+      "membership": "b6eb49105856a224b302e144a8954ce6849748aa3459576cf68bd84ca62b3fcd",
+      "sample": "528f62ba737d2ea606e17567fcf55ab700dc9d075e52c63ed5c22602f9b4f6a5",
+      "models": {
+        "model_full_GBT": {
+          "uid": "PipelineModel_06d97bab0bc4",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_3753585c29dd",
+            "GBTClassifier_f0d3b4c00bcb"
+          ],
+          "params": {
+            "maxBins": 32,
+            "stepSize": 0.1,
+            "maxIter": 6,
+            "maxMemoryInMB": 128,
+            "seed": 2029,
+            "maxDepth": 3
+          },
+          "files": {
+            "stages/0_VectorAssembler_3753585c29dd/metadata/part-00000": "6aee98ffa8fd96c422c91742893da62b43cf044253190366fa9635c12f5ffddf",
+            "stages/1_GBTClassifier_f0d3b4c00bcb/treesMetadata/part-00000-fa5ddd8c-2c5e-4cec-8995-5cdb6d05f40a-c000.snappy.parquet": "2a0dd42b4beb0044312b7c9fea61884944671c843d5d95eceaa04d7b41674c70",
+            "stages/1_GBTClassifier_f0d3b4c00bcb/data/part-00000-30ee51b4-95bc-49b6-9ccd-76006efb7a26-c000.snappy.parquet": "eb8dd636f82a8f623931352fe66cfb43f1d4502502822cee028a9b8b45b11956",
+            "stages/1_GBTClassifier_f0d3b4c00bcb/metadata/part-00000": "4a552655c8efa4e1c698a459fd6f7cd52352de480529cf14545f65684aa7f40d",
+            "metadata/part-00000": "36310977b192e2cb8694d70e476daf7b975074ee61b40f7fc92140d164fc3cfd"
+          }
+        },
+        "model_full_LR": {
+          "uid": "PipelineModel_fea564b7b229",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_65c2fadfe0dd",
+            "StandardScaler_adcfb2474acf",
+            "LogisticRegression_df079b0cdfce"
+          ],
+          "params": {
+            "regParam": 0.01,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/0_VectorAssembler_65c2fadfe0dd/metadata/part-00000": "585efae329262f9a2581be7c9742e6445d5c1bb3ca34f6f843a50db15b70660e",
+            "stages/1_StandardScaler_adcfb2474acf/data/part-00000-fd90374b-29db-440d-a07e-03ff34e04c7d-c000.snappy.parquet": "0d9e5427553c9c669d22c41b7ad35ea8c93ae14c26250e47b2b1f4eda4d1426a",
+            "stages/1_StandardScaler_adcfb2474acf/metadata/part-00000": "7ddb5b927e7f753a00409b395e509985a7f69638b70675529262c60d59d6947c",
+            "stages/2_LogisticRegression_df079b0cdfce/data/part-00000-ce4b3589-df9b-4bc9-9e5a-425106a7d522-c000.snappy.parquet": "1f6549af3f70d8718457df4cf2e96fe6547fc4793c001002bfbaf8ebe8c95d3c",
+            "stages/2_LogisticRegression_df079b0cdfce/metadata/part-00000": "a8a55142c12eca077eba64eeadc1e3de3d015db5a2a19ac8a36152b5819b7142",
+            "metadata/part-00000": "8f98704316b11fa02ae776b82925d4876a7b3d784d56db6b31e90d22330c219c"
+          }
+        },
+        "model_full_SVC": {
+          "uid": "PipelineModel_c4af1013af98",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_69193a282a5f",
+            "StandardScaler_5760e2b58eaf",
+            "LinearSVC_682c46a31a53"
+          ],
+          "params": {
+            "regParam": 0.05,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/0_VectorAssembler_69193a282a5f/metadata/part-00000": "229e4362bd20ea70677346fb35f11b81f82f096e88a0854d2ccfbfb48f8478a9",
+            "stages/1_StandardScaler_5760e2b58eaf/data/part-00000-49e8387b-5e40-462d-9a2a-20c44edbbdb3-c000.snappy.parquet": "0d9e5427553c9c669d22c41b7ad35ea8c93ae14c26250e47b2b1f4eda4d1426a",
+            "stages/1_StandardScaler_5760e2b58eaf/metadata/part-00000": "5cd7cf51a271a7219c3c2327da308fced45c8e9bd8a324483bda01505e1dc692",
+            "stages/2_LinearSVC_682c46a31a53/data/part-00000-5cccaa5b-2438-4211-b015-d79fc0188cd4-c000.snappy.parquet": "d016729e2cabc5fa76b23632d37e857d12b4a0a7d7b3e99d68c5e0ecb4a894f1",
+            "stages/2_LinearSVC_682c46a31a53/metadata/part-00000": "a21b6198e46177346ee463f4b38f477df85ea824b1439fdaaed02f935a4103b5",
+            "metadata/part-00000": "d222c82d7b3f649682062448ca7db57277beeadd440ae01688ba6b5c8a30fea1"
+          }
+        },
+        "model_ten_GBT": {
+          "uid": "PipelineModel_7f25a3859059",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_312d38458407",
+            "GBTClassifier_46c6f4e2d511"
+          ],
+          "params": {
+            "maxIter": 6,
+            "maxMemoryInMB": 128,
+            "seed": 2029,
+            "maxDepth": 3,
+            "maxBins": 32,
+            "stepSize": 0.1
+          },
+          "files": {
+            "stages/1_GBTClassifier_46c6f4e2d511/treesMetadata/part-00000-0dfe9be4-69e3-496a-bca4-16e37dcab762-c000.snappy.parquet": "2be7a58cbcc4dbed81783ff0180f0ae36b5e2c554301f77cdf968c1557ab4ba9",
+            "stages/1_GBTClassifier_46c6f4e2d511/data/part-00000-28b13d32-d34d-4a37-b490-7be2d3f703bd-c000.snappy.parquet": "96be956952c8705b98f1140baa22f1cd4640e6dd1781129d11ce5c37a2e7561a",
+            "stages/1_GBTClassifier_46c6f4e2d511/metadata/part-00000": "d2f603f31626aed65ff21cf9e3ba8d5862c5445970b08564683e42d4a2c781ab",
+            "stages/0_VectorAssembler_312d38458407/metadata/part-00000": "a3ed90289d61cc061ef16800106350feca9e639957dff12bca2aae925312a163",
+            "metadata/part-00000": "6174eb083c0e2cb951ddeb9df8ef08e5a372a71e5da961cc59f27f88511e80eb"
+          }
+        },
+        "model_ten_LR": {
+          "uid": "PipelineModel_b92fed76ea4d",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_fc8ff55eba4e",
+            "StandardScaler_e3574997481b",
+            "LogisticRegression_12495ad81702"
+          ],
+          "params": {
+            "regParam": 0.01,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/2_LogisticRegression_12495ad81702/data/part-00000-86856f5a-ea03-4e51-abc0-cfe424da3a6c-c000.snappy.parquet": "06ea44896db7b41f7088d2f7577f14a2125e37f498e09384e34a65a2f353b8c7",
+            "stages/2_LogisticRegression_12495ad81702/metadata/part-00000": "d5890f14ac51ae7417834c3cabf629bf32dec80ed2b5cc9e15b60dc4e921a605",
+            "stages/0_VectorAssembler_fc8ff55eba4e/metadata/part-00000": "b95d763cc47edbc1f54250ac0a82dd1ebb80437d438c554580fcefd58c777fd8",
+            "stages/1_StandardScaler_e3574997481b/data/part-00000-ed89be4e-be89-4516-b940-ea12b73547ae-c000.snappy.parquet": "e10987799526708fc66578790a978d8d91f2b8fc25369ea2af224cb0564eda90",
+            "stages/1_StandardScaler_e3574997481b/metadata/part-00000": "11726bdc0ed87df0211a783dbda2b02f1620df931a1a57d822efb3e598a9ab40",
+            "metadata/part-00000": "9432e63b6b2cd05d4bfd183bfdec828b5e41094768e5b9bd393eaa1b225cc12a"
+          }
+        },
+        "model_ten_SVC": {
+          "uid": "PipelineModel_507758401f09",
+          "spark": "3.5.3",
+          "stages": [
+            "VectorAssembler_8842c54c5a57",
+            "StandardScaler_777da36b242b",
+            "LinearSVC_3fc0c23acfbf"
+          ],
+          "params": {
+            "regParam": 0.05,
+            "maxIter": 20
+          },
+          "files": {
+            "stages/0_VectorAssembler_8842c54c5a57/metadata/part-00000": "692598d7ab72ff9119b2eb71685e5d30d6c931cff2e39f68508e030f39dc928b",
+            "stages/1_StandardScaler_777da36b242b/data/part-00000-2b5b8046-b311-429b-af24-501820d65074-c000.snappy.parquet": "e10987799526708fc66578790a978d8d91f2b8fc25369ea2af224cb0564eda90",
+            "stages/1_StandardScaler_777da36b242b/metadata/part-00000": "7ac72d1a365be60d0e5576ab28f5e0d235ea439769994e40f933c64a5ab8b626",
+            "stages/2_LinearSVC_3fc0c23acfbf/data/part-00000-2f39cf3a-5a81-4946-8a16-ee4c97655a69-c000.snappy.parquet": "0edc61b4d592b9e6c8dbcfffb42fc89b8aaa2792017152cc4367bd41d9254a00",
+            "stages/2_LinearSVC_3fc0c23acfbf/metadata/part-00000": "fc294cb97165315078747338099948fa12d9b69cce03617489d6c6de4777e83e",
+            "metadata/part-00000": "02e436d73698bf602d26c2b7cde05ffd1cd8226e4736c678317e9060d35301d4"
+          }
+        }
+      }
+    }
+  },
+  "inputs": "94c123acbc612b1c965f899de602eddcc3cd82c554c0e231183c7a98e59ff37f",
+  "roles": {
+    "label": "0 benign, 1 attack",
+    "B": "125 train rows per class",
+    "X": "15 held-out rows per class, benign first, interleaved",
+    "parity": "500 additional test rows per class",
+    "variance": "sample variance of imputed training numeric columns in original units",
+    "reference": "exact interventional SHAP on the same B and fitted ten-feature classifier",
+    "coverage": "joint over three rows by ten features, fixed m 2000, peek 100 through 2000",
+    "adaptive": "batch K=30, cumulative 100/500/1000/2000/4000/8000/16000",
+    "scaling": "ten-feature LR, per-flow scope, streaming Arrow batches of up to 4096 rows",
+    "speed": "NSL GBT, one warm-up plus tuning runs independent of five timed seeds"
+  }
+}
